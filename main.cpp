@@ -19,7 +19,7 @@ int main() {
             printf("Wynik: %d\n", a - b);
             break;
         case 3:
-            printf("Wynik: %d\n", a * b);
+            printf("Wynik mnozenia: %d\n", a * b);
             break;
         default:
             printf("Nieprawidlowy wybor\n");
